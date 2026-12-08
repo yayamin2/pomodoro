@@ -2,6 +2,17 @@
 
 Aplicação web de foco, estudo e organização com temática de Nova York, construída com **HTML5, CSS3 e JavaScript puro (Vanilla JS)**, sem dependências externas e com persistência de dados no navegador via `localStorage`.
 
+[![Site ao vivo](https://img.shields.io/badge/Site_ao_vivo-Foco_Nova_York-FF69B4?style=for-the-badge&logo=githubpages&logoColor=white)](https://yayamin2.github.io/pomodoro/)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+## 🌐 Ver o site ao vivo
+
+👉 **[yayamin2.github.io/pomodoro](https://yayamin2.github.io/pomodoro/)**
+
+É só abrir o link, não precisa instalar nada nem fazer login. Os dados ficam salvos no seu próprio navegador.
+
 ## O que já está implementado
 
 - **Cenário e Táxi Animado (`#sky`, `#taxi`):** Skyline gerado dinamicamente em pixels com prédios e janelas acesas ao redor de SVG do Empire State Building e da Estátua da Liberdade, acompanhado de um táxi que desliza pela rua conforme o progresso do bloco.
@@ -13,6 +24,10 @@ Aplicação web de foco, estudo e organização com temática de Nova York, cons
 - **Organizador da Semana (`#plan`):** Grade semanal de segunda a domingo com navegação entre semanas (`‹` e `›`), marcação de itens, envio direto para as tarefas de hoje (`→`) e remoção.
 - **O que Aprendi Hoje (`#learn-today`, `#learn-before`):** Registro diário com meta leve (`0/3`), histórico de dias anteriores recolhido em `<details>` e conversão direta de uma anotação em cartão de revisão (`→ cartão`).
 - **Estatísticas e Sequência (`#s-min`, `#s-focos`, `#s-done`, `#week`, `#streak`):** Resumo do dia, gráfico de barras dos últimos 7 dias, contagem de dias consecutivos estudando e botão para limpar os dados (`#wipe`).
+
+## 💻 Como usar localmente
+
+Se preferir rodar sem o link, é só baixar o repositório e abrir o arquivo `index.html` no navegador. Não precisa de servidor nem de instalação.
 
 ## Roadmap (Próximas etapas)
 
@@ -34,3 +49,14 @@ Os dados ficam salvos no próprio navegador nas seguintes chaves:
 - `foco-ny-perfil` — Nome e cor de destaque
 - `foco-ny-cartoes` — Cartões, nível de repetição e data da próxima revisão
 - `foco-ny-aprendi` — Anotações diárias e status de conversão em cartão
+
+---
+
+## 👩‍💻 Autora
+
+**Yasmin Moreno Mendes**
+
+Trainee em Java na Foursys (Fourcamp) · Estudante de Engenharia de Software na UNISA · Foco em back-end, Java e FinTechs
+
+[![GitHub](https://img.shields.io/badge/GitHub-yayamin2-181717?style=flat-square&logo=github)](https://github.com/yayamin2)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-yasminmorenomendes-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yasminmorenomendes)
