@@ -6,6 +6,7 @@ Aplicação web de foco, estudo e organização com temática de Nova York, cons
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Status](https://img.shields.io/badge/status-v1_conclu%C3%ADda-brightgreen?style=for-the-badge)
 
 ## 🌐 Ver o site ao vivo
 
@@ -24,18 +25,20 @@ Aplicação web de foco, estudo e organização com temática de Nova York, cons
 - **Organizador da Semana (`#plan`):** Grade semanal de segunda a domingo com navegação entre semanas (`‹` e `›`), marcação de itens, envio direto para as tarefas de hoje (`→`) e remoção.
 - **O que Aprendi Hoje (`#learn-today`, `#learn-before`):** Registro diário com meta leve (`0/3`), histórico de dias anteriores recolhido em `<details>` e conversão direta de uma anotação em cartão de revisão (`→ cartão`).
 - **Estatísticas e Sequência (`#s-min`, `#s-focos`, `#s-done`, `#week`, `#streak`):** Resumo do dia, gráfico de barras dos últimos 7 dias, contagem de dias consecutivos estudando e botão para limpar os dados (`#wipe`).
+- **Primeiro passinho:** Apoio para destravar e iniciar tarefas com mais facilidade.
+- **Ritual de começo:** Mini-checklist pré-foco (celular longe, água, caderno aberto) para entrar no ritmo de estudo.
+- **Mapa do metrô:** Gamificação leve em que cada bloco de foco concluído avança uma estação até concluir destinos como _Times Square_ e _Brooklyn Bridge_.
+- **Sons de ambiente:** Sons ambientes (chuva, ruído marrom e clima de _"café em Manhattan"_).
 
 ## 💻 Como usar localmente
 
 Se preferir rodar sem o link, é só baixar o repositório e abrir o arquivo `index.html` no navegador. Não precisa de servidor nem de instalação.
 
-## Roadmap (Próximas etapas)
+## 💡 Ideias para o futuro (opcional)
 
-- [ ] **16 · Primeiro passinho:** Apoio para destravar e iniciar tarefas com mais facilidade.
-- [ ] **17 · Ritual de começo:** Mini-checklist pré-foco (celular longe, água, caderno aberto) para entrar no ritmo de estudo.
-- [ ] **18 · Mapa do metrô:** Gamificação leve em que cada bloco de foco concluído avança uma estação até concluir destinos como _Times Square_ e _Brooklyn Bridge_.
-- [ ] **19 · Sons de ambiente:** Geração de sons ambientes via código (chuva, ruído marrom ou clima de _"café em Manhattan"_), na mesma linha do `beep()` com Web Audio API.
-- [ ] **20 · Backup dos dados:** Exportação e importação dos dados salvos no `localStorage` para não perder o progresso.
+A v1 está concluída e funcionando. Só falta uma ideia, que é opcional, não pendência para terminar o projeto.
+
+- **Backup dos dados:** Exportação e importação dos dados salvos no `localStorage` para não perder o progresso.
 
 ## Armazenamento Local (`localStorage`)
 
